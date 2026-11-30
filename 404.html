@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10141b">
+
+    <title>404 — Vansand Games</title>
+
+    <link rel="icon" href="assets/img/favicon.ico" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script>
+        (() => {
+            const languages = navigator.languages?.length
+                ? navigator.languages
+                : [navigator.language || "en"];
+
+            const isRussian = languages.some(language =>
+                language.toLowerCase().startsWith("ru")
+            );
+
+            document.documentElement.lang = isRussian ? "ru" : "en";
+
+            const savedTheme = localStorage.getItem("vansand-theme");
+
+            if (savedTheme === "light") {
+                document.documentElement.classList.add("light-theme");
+            }
+        })();
+    </script>
+</head>
+
+<body class="error-page">
+
+    <main class="hero">
+        <div class="hero-content">
+
+            <img class="redirect-logo" src="assets/img/Logo-Vansand-Games-No-Bg.png" alt="Vansand Games">
+
+            <div class="eyebrow">VANSAND GAMES</div>
+
+            <h1>404</h1>
+
+            <p id="error-message"></p>
+
+            <a class="primary" id="home-button" href="en/"></a>
+
+        </div>
+    </main>
+
+    <script src="assets/js/error.js"></script>
+
+</body>
+</html>
