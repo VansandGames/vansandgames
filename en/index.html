@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10141b">
+    <title>Vansand Games — Independent Game Studio</title>
+    <meta name="description" content="Vansand Games is an independent game studio creating games and unusual worlds.">
+    <link rel="icon" href="../assets/img/favicon.ico" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script>
+        (() => {
+            try {
+                if (localStorage.getItem("vansand-theme") === "light") {
+                    document.documentElement.classList.add("light-theme");
+                }
+            } catch (_) {}
+        })();
+    </script>
+</head>
+<body>
+<header>
+    <a class="logo" href="./" aria-label="Vansand Games — home"><img src="../assets/img/Logo-Vansand-Games-No-Bg.png" alt="Vansand Games"></a>
+    <nav id="navigation">
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+        <a class="language-switch" href="../ru/">RU</a>
+        <button class="theme-button" id="theme-toggle" aria-label="Change theme" type="button">☼</button>
+        <button class="menu-button" id="menu-toggle" aria-label="Open menu" aria-expanded="false" type="button">☰</button>
+    </div>
+</header>
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <div class="eyebrow">INDEPENDENT GAME STUDIO</div>
+            <h1>WE CREATE<br>OTHER WORLDS.</h1>
+            <p>Vansand Games is an independent game studio. We create games, experiment with ideas and turn unusual concepts into playable worlds.</p>
+            <a href="#games" class="primary">OUR PROJECTS</a>
+        </div>
+    </section>
+    <section class="section" id="games">
+        <div class="section-heading">
+            <div class="eyebrow">WHAT WE CREATE</div>
+            <h2>Our Projects</h2>
+            <p>Every game is a different story and a new experience.</p>
+        </div>
+        <div class="grid">
+            <article class="card featured">
+                <div class="cover cryo"></div>
+                <div class="card-content"><span class="status">IN DEVELOPMENT</span><h3>Project: CRYO</h3>
+                    <p>A science‑fiction adventure about a survivor who awoke 112 years after the “Great Silence” and set out to save humanity under the Dome.</p>
+                    <div class="tags">SCI-FI · SURVIVAL · ADVENTURE</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="cover delivery"></div>
+                <div class="card-content"><span class="status">CANCELED</span><h3>Din Don Delivery</h3>
+                    <p>A co-op delivery game about chaotic journeys, unexpected situations and teamwork.</p>
+                    <div class="tags">CO-OP · COMEDY · SIMULATOR</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="cover doe"></div>
+                <div class="card-content"><span class="status">CANCELED</span><h3>DOE</h3>
+                    <p>A comedy game about a dispatcher who has to deal with other people's problems every day.</p>
+                    <div class="tags">2D · COMEDY · MANAGEMENT</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="cover fog"></div>
+                <div class="card-content"><span class="status">CANCELED</span><h3>UNKNOWN FROM FOG</h3>
+                    <p>A horror project for Minecraft. Something unknown is watching you from the fog.</p>
+                    <div class="tags">MINECRAFT · HORROR · MOD</div>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="section about" id="about">
+        <img class="about-decoration left" src="../assets/img/Logo-Vansand-Games-No-Bg.png" alt="" aria-hidden="true">
+        <div class="about-content">
+            <div class="eyebrow">WHO WE ARE</div>
+            <h2>A Small Studio.<br>Big Ideas.</h2>
+            <p>Vansand Games is an independent game studio working on original game projects. We enjoy experimenting, exploring new mechanics and creating memorable experiences.</p>
+        </div>
+        <img class="about-decoration right" src="../assets/img/Logo-Vansand-Games-No-Bg.png" alt="" aria-hidden="true">
+    </section>
+    <section class="section contact" id="contact">
+        <div class="section-heading">
+            <div class="eyebrow">GET IN TOUCH</div>
+            <h2>Contact</h2>
+            <p>Have a question or an idea? Feel free to contact us.</p>
+        </div>
+        <a class="primary" href="../404.html">CONTACT US</a>
+    </section>
+</main>
+<footer>
+    <a class="footer-logo" href="./"><img src="../assets/img/Logo-Vansand-Games-No-Bg.png" alt="Vansand Games"></a>
+    <span>© <span id="current-year"></span> Vansand Games</span>
+    <div class="social-links" aria-label="Social media">
+        <a href="#" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
+    <a href="../ru/">Русский</a>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
