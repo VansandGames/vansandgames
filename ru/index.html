@@ -1,1 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10141b">
+    <title>Vansand Games — Независимая игровая студия</title>
+    <meta name="description" content="Vansand Games — независимая игровая студия. Мы создаём игры и необычные игровые миры.">
+    <link rel="icon" href="../assets/img/favicon.ico" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script>
+        (() => {
+            try {
+                if (localStorage.getItem("vansand-theme") === "light") {
+                    document.documentElement.classList.add("light-theme");
+                }
+            } catch (_) {}
+        })();
+    </script>
+</head>
+<body>
+<header>
+    <a class="logo" href="./" aria-label="Vansand Games — главная"><img src="../assets/img/Logo-Vansand-Games-No-Bg.png" alt="Vansand Games"></a>
+    <nav id="navigation">
+        <a href="#games">Игры</a>
+        <a href="#about">О студии</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+    <div class="header-actions">
+        <a class="language-switch" href="../en/">EN</a>
+        <button class="theme-button" id="theme-toggle" aria-label="Сменить тему" type="button">☼</button>
+        <button class="menu-button" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" type="button">☰</button>
+    </div>
+</header>
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <div class="eyebrow">НЕЗАВИСИМАЯ ИГРОВАЯ СТУДИЯ</div>
+            <h1>МЫ СОЗДАЁМ<br>ДРУГИЕ МИРЫ.</h1>
+            <p>Vansand Games — независимая игровая студия. Мы создаём игры, экспериментируем с идеями и превращаем необычные концепции в игровые миры.</p>
+            <a href="#games" class="primary">НАШИ ПРОЕКТЫ</a>
+        </div>
+    </section>
+    <section class="section" id="games">
+        <div class="section-heading">
+            <div class="eyebrow">ЧТО МЫ СОЗДАЁМ</div>
+            <h2>Наши проекты</h2>
+            <p>Каждая игра — отдельная история и новый опыт.</p>
+        </div>
+        <div class="grid">
+            <article class="card featured">
+                <div class="cover cryo"></div>
+                <div class="card-content"><span class="status">В РАЗРАБОТКЕ</span><h3>Last Human</h3>
+                    <p>Научно-фантастическое приключение о выжившем, пробудившемся спустя 112 лет после «Великой Тишины» и отправившемся спасать человечество под Куполом.</p>
+                    <div class="tags">SCI-FI · SURVIVAL · ADVENTURE</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="cover delivery"></div>
+                <div class="card-content"><span class="status">ОТМЕНЕН</span><h3>Din Don Delivery</h3>
+                    <p>Кооперативная игра о доставке заказов, безумных поездках и командной работе.</p>
+                    <div class="tags">CO-OP · COMEDY · SIMULATOR</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="cover doe"></div>
+                <div class="card-content"><span class="status">ОТМЕНЕН</span><h3>DOE</h3>
+                    <p>Комедийная игра о работе диспетчера, которому каждый день приходится решать чужие проблемы.</p>
+                    <div class="tags">2D · COMEDY · MANAGEMENT</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="cover fog"></div>
+                <div class="card-content"><span class="status">ОТМЕНЕН</span><h3>UNKNOWN FROM FOG</h3>
+                    <p>Хоррор-мод для Minecraft. Что-то неизвестное наблюдает за тобой из тумана.</p>
+                    <div class="tags">MINECRAFT · HORROR · MOD</div>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="section about" id="about">
+        <img class="about-decoration left" src="../assets/img/Logo-Vansand-Games-No-Bg.png" alt="" aria-hidden="true">
+        <div class="about-content">
+            <div class="eyebrow">КТО МЫ</div>
+            <h2>Небольшая студия.<br>Большие идеи.</h2>
+            <p>Vansand Games — независимая игровая студия, работающая над собственными игровыми проектами. Мы любим экспериментировать, пробовать новые механики и создавать запоминающиеся впечатления.</p>
+        </div>
+        <img class="about-decoration right" src="../assets/img/Logo-Vansand-Games-No-Bg.png" alt="" aria-hidden="true">
+    </section>
+    <section class="section contact" id="contact">
+        <div class="section-heading">
+            <div class="eyebrow">БУДЕМ НА СВЯЗИ</div>
+            <h2>Контакты</h2>
+            <p>Есть вопрос или предложение? Свяжитесь с нами.</p>
+        </div>
+        <a class="primary" href="../404.html">НАПИСАТЬ НАМ</a>
+    </section>
+</main>
+<footer>
+    <a class="footer-logo" href="./"><img src="../assets/img/Logo-Vansand-Games-No-Bg.png" alt="Vansand Games"></a>
+    <span>© <span id="current-year"></span> Vansand Games</span>
+    <div class="social-links" aria-label="Социальные сети">
+        <a href="#" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
+    <a href="../en/">English</a>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
 
