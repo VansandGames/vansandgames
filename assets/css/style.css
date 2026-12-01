@@ -49,6 +49,7 @@ button {
 }
 
 /* HEADER */
+
 header {
     min-height: 76px;
     padding: 0 7%;
@@ -119,7 +120,8 @@ button:hover {
     border-color: var(--accent);
 }
 
-.theme-button, .menu-button {
+.theme-button,
+.menu-button {
     width: 42px;
     height: 42px;
     padding: 0;
@@ -134,12 +136,15 @@ button:hover {
 }
 
 /* HERO */
+
 .hero {
     min-height: 570px;
     padding: 115px 9%;
     display: flex;
     align-items: center;
-    background: radial-gradient(ellipse at 75% 30%, #167d7040, transparent 55%), radial-gradient(ellipse at 10% 100%, #31518b22, transparent 45%);
+    background:
+        radial-gradient(ellipse at 75% 30%, #167d7040, transparent 55%),
+        radial-gradient(ellipse at 10% 100%, #31518b22, transparent 45%);
 }
 
 .hero-content {
@@ -185,6 +190,7 @@ h1 {
 }
 
 /* SECTIONS */
+
 .section {
     padding: 85px 9%;
 }
@@ -202,7 +208,8 @@ h1 {
     color: var(--muted);
 }
 
-/* PROJECT CARDS — existing cover elements/visuals intentionally preserved */
+/* PROJECT CARDS */
+
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -283,7 +290,68 @@ h1 {
     font-weight: 800;
 }
 
+/* PHOTO PLACEHOLDER */
+
+.photo-placeholder {
+    min-height: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(135deg, var(--surface2), var(--bg));
+    border-bottom: 1px dashed var(--border);
+}
+
+.photo-placeholder-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+    padding: 15px;
+}
+
+.photo-placeholder-icon {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--accent);
+    border-radius: 13px;
+    color: var(--accent);
+    font-size: 29px;
+    opacity: .7;
+}
+
+/* DOWNLOAD BUTTON */
+
+.download-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.download-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 150px;
+    margin: 0;
+    text-align: center;
+    text-decoration: none;
+}
+
 /* ABOUT + DECORATIVE COMPANY LOGOS */
+
 .about {
     position: relative;
     overflow: hidden;
@@ -332,11 +400,13 @@ h1 {
 }
 
 /* CONTACT */
+
 .contact {
     min-height: 300px;
 }
 
 /* FOOTER + SOCIAL LINKS */
+
 footer {
     padding: 35px 9%;
     display: flex;
@@ -380,7 +450,9 @@ footer a:hover {
 }
 
 /* REDIRECT + 404 */
-.redirect-page .hero, .error-page .hero {
+
+.redirect-page .hero,
+.error-page .hero {
     min-height: 100vh;
 }
 
@@ -402,15 +474,18 @@ footer a:hover {
 }
 
 /* MOBILE */
+
 @media (max-width: 650px) {
     header {
         padding: 0 5%;
         min-height: 70px;
     }
+
     .logo img {
         width: 42px;
         height: 42px;
     }
+
     nav {
         display: none;
         position: absolute;
@@ -424,58 +499,77 @@ footer a:hover {
         align-items: flex-start;
         gap: 20px;
     }
+
     nav.open {
         display: flex;
     }
+
     nav a {
         display: block;
         font-size: 15px;
     }
+
     .menu-button {
         display: flex;
     }
+
     .hero {
         padding: 85px 6%;
         min-height: 500px;
     }
+
     h1 {
         letter-spacing: -2px;
     }
+
     .hero p {
         font-size: 16px;
     }
+
     .section {
         padding: 60px 6%;
     }
+
     .section-heading h2 {
         font-size: 30px;
     }
+
     .about h2 {
         font-size: 34px;
     }
+
     .about-decoration {
         width: 95px;
         height: 95px;
         opacity: .045;
     }
+
     .about-decoration.left {
         left: -12px;
     }
+
     .about-decoration.right {
         right: -12px;
     }
+
     footer {
         padding: 30px 6%;
     }
+
     .social-links {
         width: 100%;
         flex-wrap: wrap;
         gap: 18px;
     }
 
+    .photo-placeholder {
+        height: 180px;
+        min-height: 180px;
+    }
 }
 
 /* SCROLL REVEAL */
+
 .reveal {
     opacity: 0;
     transform: translateY(28px);
@@ -500,15 +594,17 @@ footer a:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
         scroll-behavior: auto !important;
         transition-duration: .01ms !important;
         animation-duration: .01ms !important;
     }
+
     .reveal {
         opacity: 1;
         transform: none;
         transition: none;
     }
-
 }
